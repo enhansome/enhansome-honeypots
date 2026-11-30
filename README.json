@@ -60,7 +60,7 @@
             "open_issues": 19,
             "owner": "caesar0301",
             "repo": "awesome-pcaptools",
-            "stars": 3447,
+            "stars": 3446,
             "topics": []
           },
           "first_seen": "2026-08-28T15:38:22.885Z"
@@ -763,11 +763,11 @@
                 "id": 1124476057,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T01:56:47Z",
+                "last_commit": "2026-11-30T13:57:07Z",
                 "open_issues": 3,
                 "owner": "WebDecoy",
                 "repo": "FCaptcha",
-                "stars": 293,
+                "stars": 295,
                 "topics": [
                   "ai-bot-detection",
                   "anti-bot",
@@ -1545,7 +1545,7 @@
                 "open_issues": 78,
                 "owner": "citronneur",
                 "repo": "rdpy",
-                "stars": 1735,
+                "stars": 1734,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:38:22.885Z"
@@ -2345,10 +2345,10 @@
                 "language": "Python",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-09T20:46:06Z",
-                "open_issues": 33,
+                "open_issues": 34,
                 "owner": "mushorg",
                 "repo": "conpot",
-                "stars": 1556,
+                "stars": 1557,
                 "topics": [
                   "hacktoberfest",
                   "honeypot",
@@ -2471,10 +2471,10 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-23T06:58:35Z",
-                "open_issues": 12,
+                "open_issues": 13,
                 "owner": "thinkst",
                 "repo": "opencanary",
-                "stars": 3141,
+                "stars": 3144,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:38:22.885Z"
@@ -2917,7 +2917,7 @@
                 "id": 54714794,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T16:27:47Z",
+                "last_commit": "2026-11-29T19:54:25Z",
                 "open_issues": 47,
                 "owner": "rabbitstack",
                 "repo": "fibratus",
@@ -3051,7 +3051,7 @@
                 "open_issues": 65,
                 "owner": "hatching",
                 "repo": "vmcloak",
-                "stars": 526,
+                "stars": 527,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:38:22.885Z"
@@ -3128,7 +3128,7 @@
                 "open_issues": 5,
                 "owner": "androguard",
                 "repo": "androguard",
-                "stars": 6466,
+                "stars": 6468,
                 "topics": [
                   "android",
                   "dalvik",
@@ -3184,7 +3184,7 @@
                 "open_issues": 2,
                 "owner": "telekom-security",
                 "repo": "tpotce",
-                "stars": 9784,
+                "stars": 9785,
                 "topics": [
                   "deception",
                   "docker",
@@ -3213,7 +3213,7 @@
                 "open_issues": 8,
                 "owner": "beelzebub-labs",
                 "repo": "beelzebub",
-                "stars": 2264,
+                "stars": 2266,
                 "topics": [
                   "acis",
                   "agentic-ai-security",
@@ -4107,11 +4107,11 @@
                 "id": 35494746,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T00:53:38Z",
-                "open_issues": 63,
+                "last_commit": "2026-11-30T10:24:47Z",
+                "open_issues": 58,
                 "owner": "cowrie",
                 "repo": "cowrie",
-                "stars": 6732,
+                "stars": 6741,
                 "topics": [
                   "attacker",
                   "cowrie",
@@ -4260,7 +4260,7 @@
                 "open_issues": 10,
                 "owner": "ncouture",
                 "repo": "MockSSH",
-                "stars": 131,
+                "stars": 132,
                 "topics": [
                   "cybersecurity",
                   "devsecops",
@@ -5249,10 +5249,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-26T21:03:59Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "thinkst",
                 "repo": "canarytokens",
-                "stars": 2292,
+                "stars": 2297,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:38:22.885Z"
@@ -5968,7 +5968,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T12:30:45.539Z",
+    "last_updated": "2026-11-30T14:20:33.855Z",
     "original_repository_info": {
       "archived": false,
       "description": "an awesome list of honeypot resources",
