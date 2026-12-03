@@ -19,7 +19,7 @@
             "open_issues": 25,
             "owner": "rshipp",
             "repo": "awesome-malware-analysis",
-            "stars": 14482,
+            "stars": 14487,
             "topics": [
               "analysis-framework",
               "automated-analysis",
@@ -60,7 +60,7 @@
             "open_issues": 18,
             "owner": "caesar0301",
             "repo": "awesome-pcaptools",
-            "stars": 3446,
+            "stars": 3447,
             "topics": []
           },
           "first_seen": "2026-08-28T15:38:22.885Z"
@@ -627,7 +627,7 @@
                 "open_issues": 4,
                 "owner": "BlessedRebuS",
                 "repo": "Krawl",
-                "stars": 846,
+                "stars": 847,
                 "topics": [
                   "ai",
                   "ai-security",
@@ -763,11 +763,11 @@
                 "id": 1124476057,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T20:26:24Z",
+                "last_commit": "2026-12-03T02:23:23Z",
                 "open_issues": 3,
                 "owner": "WebDecoy",
                 "repo": "FCaptcha",
-                "stars": 297,
+                "stars": 302,
                 "topics": [
                   "ai-bot-detection",
                   "anti-bot",
@@ -805,8 +805,8 @@
                 "id": 774347865,
                 "language": "JavaScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-13T13:12:35Z",
-                "open_issues": 15,
+                "last_commit": "2026-12-02T12:21:17Z",
+                "open_issues": 17,
                 "owner": "SAP",
                 "repo": "cloud-active-defense",
                 "stars": 112,
@@ -1044,7 +1044,7 @@
                 "language": "PHP",
                 "license": null,
                 "last_commit": "2026-02-19T10:46:23Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "eymengunay",
                 "repo": "EoHoneypotBundle",
                 "stars": 39,
@@ -1471,7 +1471,7 @@
                     "id": 1170272795,
                     "language": "PHP",
                     "license": "GPL-2.0",
-                    "last_commit": "2026-12-01T14:59:48Z",
+                    "last_commit": "2026-12-02T19:34:23Z",
                     "open_issues": 1,
                     "owner": "WebDecoy",
                     "repo": "wordpress-plugin",
@@ -1591,7 +1591,7 @@
                 "open_issues": 14,
                 "owner": "qeeqbox",
                 "repo": "honeypots",
-                "stars": 989,
+                "stars": 990,
                 "topics": [
                   "credentials",
                   "emulator",
@@ -1692,11 +1692,11 @@
                 "id": 799870612,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-01T00:06:01Z",
+                "last_commit": "2026-12-02T03:42:10Z",
                 "open_issues": 7,
                 "owner": "0xBallpoint",
                 "repo": "trapster-community",
-                "stars": 170,
+                "stars": 171,
                 "topics": [
                   "ai",
                   "cybersecurity",
@@ -2237,7 +2237,7 @@
                 "id": 735848853,
                 "language": "Go",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T09:34:23Z",
+                "last_commit": "2026-12-02T12:16:59Z",
                 "open_issues": 0,
                 "owner": "referefref",
                 "repo": "honeydet",
@@ -2344,8 +2344,8 @@
                 "id": 8904242,
                 "language": "Python",
                 "license": "GPL-2.0",
-                "last_commit": "2026-12-01T13:53:19Z",
-                "open_issues": 34,
+                "last_commit": "2026-12-02T22:52:40Z",
+                "open_issues": 41,
                 "owner": "mushorg",
                 "repo": "conpot",
                 "stars": 1557,
@@ -2372,7 +2372,7 @@
                 "id": 37935964,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-08-11T18:35:34Z",
+                "last_commit": "2026-12-02T14:56:19Z",
                 "open_issues": 0,
                 "owner": "sjhilt",
                 "repo": "GasPot",
@@ -2474,7 +2474,7 @@
                 "open_issues": 13,
                 "owner": "thinkst",
                 "repo": "opencanary",
-                "stars": 3149,
+                "stars": 3151,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:38:22.885Z"
@@ -2918,10 +2918,10 @@
                 "language": "Go",
                 "license": "NOASSERTION",
                 "last_commit": "2026-12-01T19:12:15Z",
-                "open_issues": 46,
+                "open_issues": 47,
                 "owner": "rabbitstack",
                 "repo": "fibratus",
-                "stars": 2572,
+                "stars": 2573,
                 "topics": [
                   "blue-team",
                   "detection-engineering",
@@ -3128,7 +3128,7 @@
                 "open_issues": 5,
                 "owner": "androguard",
                 "repo": "androguard",
-                "stars": 6470,
+                "stars": 6474,
                 "topics": [
                   "android",
                   "dalvik",
@@ -3184,7 +3184,7 @@
                 "open_issues": 0,
                 "owner": "telekom-security",
                 "repo": "tpotce",
-                "stars": 9797,
+                "stars": 9803,
                 "topics": [
                   "deception",
                   "docker",
@@ -3213,7 +3213,7 @@
                 "open_issues": 9,
                 "owner": "beelzebub-labs",
                 "repo": "beelzebub",
-                "stars": 2269,
+                "stars": 2278,
                 "topics": [
                   "acis",
                   "agentic-ai-security",
@@ -4090,7 +4090,7 @@
                 "open_issues": 49,
                 "owner": "skeeto",
                 "repo": "endlessh",
-                "stars": 8603,
+                "stars": 8605,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:38:22.885Z"
@@ -4108,10 +4108,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-30T10:24:47Z",
-                "open_issues": 60,
+                "open_issues": 65,
                 "owner": "cowrie",
                 "repo": "cowrie",
-                "stars": 6752,
+                "stars": 6758,
                 "topics": [
                   "attacker",
                   "cowrie",
@@ -5001,7 +5001,7 @@
                 "id": 3493279,
                 "language": "Python",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-30T19:33:17Z",
+                "last_commit": "2026-12-03T02:33:42Z",
                 "open_issues": 4,
                 "owner": "buffer",
                 "repo": "thug",
@@ -5252,7 +5252,7 @@
                 "open_issues": 7,
                 "owner": "thinkst",
                 "repo": "canarytokens",
-                "stars": 2298,
+                "stars": 2301,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:38:22.885Z"
@@ -5642,7 +5642,7 @@
                 "open_issues": 52,
                 "owner": "ivre",
                 "repo": "ivre",
-                "stars": 4234,
+                "stars": 4235,
                 "topics": [
                   "bro",
                   "easm",
@@ -5968,7 +5968,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T21:54:05.669Z",
+    "last_updated": "2026-12-03T03:02:39.926Z",
     "original_repository_info": {
       "archived": false,
       "description": "an awesome list of honeypot resources",
@@ -5980,7 +5980,7 @@
       "open_issues": 41,
       "owner": "paralax",
       "repo": "awesome-honeypots",
-      "stars": 10701,
+      "stars": 10707,
       "topics": [
         "awesome",
         "awesome-list",
